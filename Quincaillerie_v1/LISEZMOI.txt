@@ -1,0 +1,25 @@
+QUINCAILLERIE - Gestion de stock, ventes et achats  v1.0
+=========================================================
+- Quincaillerie_32bit.exe : Windows 32 bits (fonctionne aussi sur 64 bits)
+- Quincaillerie_64bit.exe : Windows 64 bits
+Windows 7 / 8 / 10 / 11. Aucune installation, aucune DLL a ajouter (SQLite est integre).
+
+BASE DE DONNEES : quincaillerie.db, creee automatiquement a cote du .exe
+(ou dans %APPDATA%\Quincaillerie si le dossier n'est pas inscriptible).
+Pour sauvegarder vos donnees : copiez simplement ce fichier.
+
+MODULES
+- Tableau de bord : articles references, valeur du stock, ventes du jour, benefice du mois,
+  et liste des produits a reapprovisionner (stock <= seuil d'alerte, affiches en rouge).
+- Produits : code-bar/reference, designation, categorie, unite (piece, metre, kg, litre...),
+  prix d'achat, prix de vente, stock, seuil d'alerte, emplacement (rayon/allee).
+  Recherche (nom, code, rayon), filtre par categorie ou "stock bas", "Ajuster le stock" (inventaire).
+  Les quantites decimales sont acceptees (ex. 2,5 metres).
+- Categories : 10 categories de quincaillerie fournies ; ajoutez, renommez, supprimez.
+  On peut aussi saisir une nouvelle categorie directement dans la fiche produit.
+- Fournisseurs : coordonnees et total des achats.
+- Ventes : panier multi-lignes, recherche par nom ou code-bar (un code-bar saisi/scanne puis Entree
+  ajoute directement la ligne), remise, client facultatif, controle du stock. Le stock baisse et le benefice
+  est enregistre. "Annuler la vente" remet les quantites en stock.
+- Achats : reapprovisionnement aupres d'un fournisseur ; le stock augmente et le prix d'achat des produits
+  peut etre mis a jour. "Annuler l'achat" retire les quantites du stock (si encore disponibles).
